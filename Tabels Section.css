@@ -1,0 +1,117 @@
+body {
+  background: linear-gradient(to bottom, #1a1a1a, #3b0a0a, #800208);
+  height: 200vh;
+  margin: 0;
+  color: white;
+}
+
+ul{
+    list-style-type: none;
+}
+
+
+.Home a {
+    color: #fffefe;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    right: 500px;
+}
+
+.Home a:hover {
+  color: #800208; 
+}
+
+.AboutUs a {
+    color: #ffffff;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    right: 400px;
+
+}
+.AboutUs a:hover {
+    color: #800208;
+}
+
+.Support a {
+    color: #ffffff;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    right: 300px;
+    
+}
+.Support a:hover {
+    color: #800208;
+}
+
+
+.Contact a {
+    color: #ffffff;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    right: 200px;
+    
+}
+.Contact a:hover {
+    color: #800208;
+}
+
+.Sections a {
+    color: #ffffff;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    right: 100px;
+}
+
+.Sections a:hover {
+    color: #800208 ;
+}
+
+.Home1 a {
+    font-style: italic;
+    font-size: 2em;
+    font-weight: bold;
+    color: #800208;
+    text-decoration: none;
+    position: absolute;
+    top: 10px;
+    left: 60px;
+}
+.title{
+    position: absolute;
+    top: 150px;
+
+}
+.ol{
+    position: absolute;
+    top: 200px;
+}
+.p{
+    position: absolute;
+    top: 600px;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  color: white;
+  background: linear-gradient(270deg, #1a1a1a, #3b0a0a, #4e0307);
+  background-size: 600% 600%;
+  animation: gradientFlow 10s ease infinite;
+}
+
+/* حركة الألوان */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
